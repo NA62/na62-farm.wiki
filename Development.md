@@ -1,4 +1,4 @@
-# Development instruction
+# Cloning the code within the farm (without GPN)
 As a developer you'd like to clone all the projects within the NA62 collaboration. The code needed to do this on a farm PC which has no direct connection to the web is provided here. The idea is to open a ssh tunnel to a PC that is connected to the GPN and clone via the tunneled port.
 
 ```sh
