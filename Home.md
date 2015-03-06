@@ -1,1 +1,1 @@
-Welcome to the na26-farm wiki!
+Welcome to the documentation of the na26-farm framework. Please find the list of pages on the right.
