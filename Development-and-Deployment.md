@@ -1,6 +1,4 @@
 
-# Development and Deployment
-
 ## Versioning
 Development is based on the git flow branching model (see http://nvie.com/posts/a-successful-git-branching-model/ and http://danielkummer.github.io/git-flow-cheatsheet/). In short this means that you always touch code in a feature specific branch called ```feature/yourNewFeature``` and merge these branches into the ```develop``` branch after finishing the new feature. To release the branch you can use git flow:
 
