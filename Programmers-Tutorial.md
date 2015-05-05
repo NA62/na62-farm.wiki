@@ -9,3 +9,6 @@ From there you can log to localhost or na62farmdev1.
 Every machine mounts /performance which stores an Eclipse installation: To start it type ```/performance/eclipse/eclipse```. If you want to run the program within eclipse (e.g. for debugging with gdb) you need to be root, so please start eclipse as root.
 
 As workspace select ```/workspace``` which is also mounted on every farm pc.
+
+# Development
+Please visit [[Development]] to see a guide about how to develop and deploy the pc-farm software.
