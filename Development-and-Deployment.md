@@ -24,7 +24,7 @@ git checkout develop
 Every version number has three digits: A.B.C
 
 **Up to Version 0.12.X**
-B was the minor version and C the minor version number as no stable release has been committed yet.
+B was the major and C the minor version number as no stable release has been committed yet.
 
 **From now on** the version numbers have the following semantics:
 <dl>
